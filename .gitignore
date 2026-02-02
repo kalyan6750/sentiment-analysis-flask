@@ -3,4 +3,5 @@ model.pkl
 vectorizer.pkl
 .DS_Store
 __pycache__/
+data/dataset.csv
 
